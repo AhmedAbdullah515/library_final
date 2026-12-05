@@ -16,7 +16,7 @@ class Searchpage extends StatelessWidget {
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.only(
             bottomLeft: Radius.circular(20),
-            bottomRight: Radius.circular(20),
+            bottomRight: Radius.circular(20),//fucken bottom
           ),
         ),
         title: Center(
