@@ -1,6 +1,6 @@
 class BookModel {
   final int id;
-  final String imageurl;
+  final String imageurl;//fuck
   final num price;
   final String title;
   final String author;
